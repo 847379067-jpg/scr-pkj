@@ -1,0 +1,140 @@
+SC4J
+Copyright 2026 Fog of War Labs (https://fogofwarlabs.org)
+
+This product is licensed under the Apache License, Version 2.0 (LICENSE).
+
+Third-party material
+====================
+
+The repository and its distributions carry the following third-party material. Each entry names its licence and where its full
+licence text lives.
+
+Art and models
+--------------
+
+KayKit Character Pack: Adventures 1.0 and KayKit Medieval Hexagon Pack 1.0 by Kay Lousberg; Poly Haven textures
+(rendered into the pictures of the demo mod jar)
+  CC0 1.0 Universal (public domain dedication).
+  Sources and licence references: mods/demo/THIRD-PARTY.md (carried in demo.jar).
+
+Fonts
+-----
+
+The repository and its distributions ship no third-party font. The demo font is drawn for the project (mods/demo/src/assets/svg/fonts).
+
+Libraries in the distributions
+------------------------------
+
+Each distribution (the launcher, the runtime, the Beacon.Link node, the development install) carries LICENSE, this NOTICE and the
+folder licenses/ with the licence texts named below; the mod jars carry LICENSE and NOTICE in META-INF/. Which distribution carries
+which library is given in brackets.
+
+LWJGL 3.3.6 (org.lwjgl: lwjgl, lwjgl-glfw, lwjgl-opengl, lwjgl-openal, lwjgl-stb, with their Windows natives; runtime,
+development install)
+  BSD 3-Clause License. Text: licenses/LWJGL-BSD-3-Clause.txt.
+  lwjgl-opengl: Khronos OpenGL registry licence (MIT style). Text: licenses/Khronos-OpenGL-MIT.txt.
+  The natives contain third-party libraries under their own licences:
+  - GLFW 3.5.0 (glfw.dll): zlib/libpng License. Text: licenses/GLFW-zlib.txt.
+  - OpenAL Soft 1.24.1 (OpenAL.dll): GNU Library General Public License 2 or later, taken under the GNU Lesser General Public
+    License 2.1. Text: licenses/LGPL-2.1.txt. Sources: https://github.com/kcat/openal-soft.
+  - stb (lwjgl_stb.dll): MIT License or public domain (Unlicense); SC4J takes it under the MIT License. Text: licenses/stb-MIT.txt.
+  - libffi 3.4.6 (lwjgl.dll): MIT License. Text: licenses/libffi-MIT.txt.
+
+JavaCPP 1.5.13 (org.bytedeco:javacpp, with its windows-x86_64 natives; launcher, runtime, development install)
+  Apache License 2.0 (LICENSE) or GNU General Public License 2 or later, or GPL 2 with the Classpath Exception
+  (licenses/GPL-2.0-with-Classpath-Exception.txt); SC4J takes it under the Apache License 2.0.
+  Its natives include the Microsoft Visual C++ and Universal C runtime libraries (msvcp140, msvcp140_1, msvcp140_2, vcruntime140,
+  vcruntime140_1, vcruntime140_threads, concrt140, vcomp140, libomp140, ucrtbase, api-ms-win-*.dll), redistributable under the
+  Microsoft Visual Studio licence terms.
+
+JavaCPP Presets for FFmpeg 7.1-1.5.11 (org.bytedeco:ffmpeg, the LGPL build, with its windows-x86_64 natives; runtime,
+development install)
+  Presets: Apache License 2.0 (LICENSE) or GNU General Public License 2 with the Classpath Exception; SC4J takes them under the Apache
+  License 2.0.
+  FFmpeg 7.1 libraries (avcodec, avdevice, avfilter, avformat, avutil, swresample, swscale): GNU Lesser General Public License 3 or
+  later (the build's own licence string). Text: licenses/LGPL-3.0.txt with licenses/GPL-3.0.txt.
+  Sources: https://ffmpeg.org and https://github.com/bytedeco/javacpp-presets (ffmpeg, 1.5.11).
+  Built into the FFmpeg libraries (versions from ffmpeg/cppbuild.sh of javacpp-presets 1.5.11):
+  - zlib 1.3.1: zlib License. Text: licenses/zlib.txt.
+  - LAME 3.100 (www.mp3dev.org): GNU Library General Public License 2 or later, taken under the GNU Lesser General Public License
+    2.1. Text: licenses/LGPL-2.1.txt.
+  - Speex 1.2.1: BSD 3-Clause License. Text: licenses/Speex-BSD-3-Clause.txt.
+  - Opus 1.3.1: BSD 3-Clause License. Text: licenses/Opus-BSD-3-Clause.txt.
+  - libvpx 1.14.1: BSD 3-Clause License. Text: licenses/libvpx-BSD-3-Clause.txt.
+  - libwebp 1.4.0: BSD 3-Clause License. Text: licenses/libwebp-BSD-3-Clause.txt.
+  - OpenH264 2.4.1: BSD 2-Clause License. Text: licenses/OpenH264-BSD-2-Clause.txt.
+  - libaom 3.9.1: BSD 2-Clause License. Text: licenses/libaom-BSD-2-Clause.txt.
+  - SVT-AV1 2.2.1: BSD 3-Clause Clear License. Text: licenses/SVT-AV1-BSD-3-Clause-Clear.txt.
+  - OpenCORE AMR 0.1.6: Apache License 2.0 (LICENSE). Its notice file: licenses/opencore-amr-NOTICE.txt.
+  - VisualOn AMR-WB encoder 0.1.3: Apache License 2.0 (LICENSE). Its notice: "Additional Codecs. These files are Copyright
+    2003-2010 VisualOn, but released under the Apache2 License."
+  - OpenSSL 3.3.2: Apache License 2.0 (LICENSE).
+  - FreeType 2.13.3: FreeType License. Text: licenses/FreeType-FTL.txt.
+    Portions of this software are copyright (C) 2024 The FreeType Project (www.freetype.org). All rights reserved.
+  - libxml2 2.9.12: MIT License. Text: licenses/libxml2-MIT.txt.
+  - Intel Media SDK dispatcher (mfx_dispatch 1.35.1): BSD 3-Clause License. Text: licenses/mfx_dispatch-BSD-3-Clause.txt.
+  - SRT 1.5.3: Mozilla Public License 2.0. Text: licenses/MPL-2.0.txt. Sources: https://github.com/Haivision/srt (v1.5.3).
+  - zimg 3.0.5: WTFPL 2. Text: licenses/zimg-WTFPL.txt.
+  - nv-codec-headers 12.2.72.0 (NVIDIA codec API headers): MIT License. Text: licenses/nv-codec-headers-MIT.txt.
+  - Vulkan headers (1.3.277 or later, from the build system): Apache License 2.0 (LICENSE). Copyright 2015-2024 The Khronos
+    Group Inc.
+  - GCC runtime (libgcc, libstdc++): GNU General Public License 3 with the GCC Runtime Library Exception 3.1. Texts:
+    licenses/GPL-3.0.txt and licenses/GCC-Runtime-Library-Exception-3.1.txt.
+
+OpenJFX 25.0.2 (javafx-base, javafx-graphics, javafx-controls, with their Windows natives; launcher, development install)
+  GNU General Public License 2 with the Classpath Exception. Text: licenses/GPL-2.0-with-Classpath-Exception.txt.
+
+OpenJDK Java runtime (an image of the JDK that builds the package, made with its jlink; user package, folder java/)
+  GNU General Public License 2 with the Classpath Exception. Text: licenses/GPL-2.0-with-Classpath-Exception.txt. The image carries
+  the licence texts and notices of the JDK and of its third-party parts in java/legal/, and its vendor and version in java/release.
+
+CTranslate2 4.9.1 through ctranslate2-java 4.9.1-1-SNAPSHOT (org.fogofwarlabs:ctranslate2-java, with the native libraries of the
+package's platform; launcher, runtime, development install)
+  The binding: Apache License 2.0 (LICENSE). CTranslate2: MIT License. Text: licenses/CTranslate2-MIT.txt.
+  The native libraries contain third-party code under its own licences; the packages that carry a part only are given in brackets:
+  - spdlog, with the fmt library: MIT License. Text: licenses/spdlog-MIT.txt.
+  - JSON for Modern C++ 3.11.2 (nlohmann/json): MIT License. Text: licenses/nlohmann-json-MIT.txt.
+  - half 2.2.0 (half_float): MIT License; avx_mathfun.h: MIT License and zlib License; neon_mathfun.h: zlib License.
+    Texts: licenses/CTranslate2-third-party-headers.txt.
+  - avx512_mathfun.h from SIMD_Utils: BSD 2-Clause License. Text: licenses/simd_utils-BSD-2-Clause.txt.
+  - cpu_features [windows-x64, linux-x64]: Apache License 2.0. Text: licenses/cpu_features-Apache-2.0.txt.
+  - oneDNN 3.1.1 [windows-x64, linux-x64]: Apache License 2.0. Text: licenses/oneDNN-Apache-2.0.txt. Its third-party
+    components and their licences: licenses/oneDNN-THIRD-PARTY-PROGRAMS.txt.
+  - Intel oneAPI Math Kernel Library (oneMKL) 2025.3.0 [windows-x64, linux-x64]: Intel Simplified Software License (Version
+    October 2022). Text: licenses/oneMKL-Intel-Simplified-Software-License.txt.
+  - OpenBLAS 0.3.30 [linux-arm64]: BSD 3-Clause License. Text: licenses/OpenBLAS-BSD-3-Clause.txt.
+  - ruy [linux-arm64, macos-arm64]: Apache License 2.0. Text: licenses/ruy-Apache-2.0.txt.
+  - cpuinfo, used by ruy [linux-arm64, macos-arm64]: BSD 2-Clause License. Text: licenses/cpuinfo-BSD-2-Clause.txt.
+  - BS::thread_pool [macos-arm64]: MIT License. Text: licenses/BS_thread_pool-MIT.txt.
+  - GNU OpenMP runtime library, libgomp.so.1 of GCC [linux-x64, linux-arm64]: GNU General Public License 3 with the GCC Runtime
+    Library Exception 3.1. Texts: licenses/GPL-3.0.txt and licenses/GCC-Runtime-Library-Exception-3.1.txt. Sources:
+    https://gcc.gnu.org.
+  - Intel OpenMP runtime library 2025.3.0, libiomp5md.dll [windows-x64]: Intel End User License Agreement for Developer Tools
+    (Version August 2024). Text: licenses/Intel-OpenMP-EULA-Developer-Tools.txt. Its third-party components and their licences:
+    licenses/Intel-OpenMP-THIRD-PARTY-PROGRAMS.txt.
+  On Windows it uses the Microsoft Visual C++ runtime of the JavaCPP natives above.
+  The translation models that the launcher downloads on request are not part of the distributions; the launcher shows each model's
+  licence before its download.
+
+llama.cpp through llama-java 0.1.0 (org.fogofwarlabs:llama-java, with the native libraries of the package's platform; launcher,
+runtime, development install)
+  The binding: Apache License 2.0 (LICENSE). llama.cpp and ggml, release b12811: MIT License. Text: licenses/llama.cpp-MIT.txt.
+  - LLVM OpenMP runtime library, libomp.dll [windows-x64]: Apache License 2.0 with LLVM Exceptions; parts under the University of
+    Illinois/NCSA Open Source License and the MIT License. Text: licenses/LLVM-OpenMP-Apache-2.0-WITH-LLVM-exception.txt.
+  On Linux it uses the GNU OpenMP runtime (libgomp.so.1) and the Vulkan loader (libvulkan.so.1) of the system, on macOS Accelerate and
+  Metal of the operating system, and on Windows the Microsoft Visual C++ runtime of the JavaCPP natives above.
+
+JetBrains Java Annotations 23.0.0 (org.jetbrains:annotations; every distribution with a Java class path)
+  Apache License 2.0 (LICENSE).
+
+Build and test tools (not in the distributions)
+-----------------------------------------------
+
+Gradle Wrapper (gradle/wrapper/gradle-wrapper.jar)
+  Apache License 2.0 (LICENSE of this repository holds the text).
+
+Apache Batik 1.19 (build of the demo's assets only)
+  Apache License 2.0 (LICENSE of this repository holds the text).
+
+JUnit 5 (tests only)
+  Eclipse Public License 2.0.
