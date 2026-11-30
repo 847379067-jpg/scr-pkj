@@ -1,0 +1,45 @@
+# Build output
+build/
+dist/
+out*/
+classes/
+*.class
+*.jar
+*.log
+*.tmp
+
+# Private/runtime data
+runtime/
+launcher/
+userdata/
+mods/
+maps/
+backups/
+research/
+*.spc
+*.rep
+*.key
+*.pem
+*.pfx
+*.p12
+account.json
+identity.key
+peer.key
+
+# Editor/IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.settings/
+.gradle/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local test artifacts
+*.bak
+*.orig
+*.patched.class
